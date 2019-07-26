@@ -6,7 +6,7 @@ UPS python»ùÓÚPython3¿ª·¢£¬ÎÒÃÇ°ÑUPSµÄÊý¾Ý°üÐ­Òé½âÎö¡¢IO¿ÚÌ½²â·â×°³ÉÁËUPSÀà¿â£¬¾
 
 * GUI_pyÎÄ¼þ¼ÐÄÚÊÇ»ùÓÚtkinter¿âÐ´µÄUPSÉÏÎ»»ú³ÌÐò¡£¿ÉÒÔµÃµ½UPSµÄ°æ±¾ºÅ¡¢µçÔ´ÊäÈëÊÇ·ñÕý³£¡¢µç³ØµÄµçÁ¿¡¢UPSÊä³öµçÑ¹Öµ¡£
 
-![](https://github.com/rcdrones/UPSPACK_V2/raw/master/doc/img/tk.png)
+![](images/tk.png)
 
 * console_pyÎÄ¼þ¼ÐÄÚÊÇ»ùÓÚ¿ØÖÆÌ¨Êä³öµÄ³ÌÐò¡£¹¦ÄÜºÍGUI³ÌÐòÀàËÆ¡£
 
