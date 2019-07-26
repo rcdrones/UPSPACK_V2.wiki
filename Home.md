@@ -10,23 +10,23 @@ UPS python»ùÓÚPython3¿ª·¢£¬ÎÒÃÇ°ÑUPSµÄÊı¾İ°üĞ­Òé½âÎö¡¢IO¿ÚÌ½²â·â×°³ÉÁËUPSÀà¿â£¬¾
 
 * console_pyÎÄ¼ş¼ĞÄÚÊÇ»ùÓÚ¿ØÖÆÌ¨Êä³öµÄ³ÌĞò¡£¹¦ÄÜºÍGUI³ÌĞòÀàËÆ¡£
 
-![](https://github.com/rcdrones/UPSPACK_V2/raw/master/doc/img/console.png)
+![](images/console.png)
 
 * single_io_pyÎÄ¼ş¼ĞÊÇÀûÓÃÊ÷İ®ÅÉÈÎÒâGPIO¿Ú£¨Ä¬ÈÏÎªGPIO_18£©½ÓUPSµÄSTA½Ó¿Ú£¬½øĞĞµç³ØµÍÑ¹¹Ø»ú²Ù×÷¡£*±ÈÈçÄãµÄÊ÷İ®ÅÉUART½Ó¿ÚĞèÒªÓÃÓÚÆäËûÓÃÍ¾£¬ÕâÊ±ºòÓÃÈÎÒâGPIOÀ´Ì½²âUPSµç³ØµÄµÍÑ¹Çé¿ö£¬ÈÃÊ÷İ®ÅÉÔÚµç³ØÃ»µçÖ®Ç°£¬ÎÈÍ×µÄ¹Ø»ú¡£*
 
-![](https://github.com/rcdrones/UPSPACK_V2/raw/master/doc/img/single.png)
+![](images/single.png)
 
 * email¾¯±¨¹¦ÄÜ£ºÔÚUPS¹Ø»úµÄÊ±ºò°Ñemail·¢ËÍµ½¿ÉÉèÖÃµÄµØÖ·ÉÏ¡£[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/blob/master/doc/config_email_alert.md)
 
-![](https://github.com/rcdrones/UPSPACK_V2/raw/master/doc/img/mail1.png)
+![](images/mail1.png)
 
 
 # Èí¼ş½ÌÑ§£º
 * Ê÷İ®ÅÉºÍUPS£¬Í¨¹ı´®¿ÚÏàÁ¬¡£ĞèÒªÈ·±£´®¿Ú0ÕıÈ·¼¤»î£¬²¢ÇÒÕıÈ·Ö¸ÏòGPIO¿ÚÉÏ¡£¿ÉÓÃÃüÁîls -l /dev ½øĞĞ²é¿´£¬Èç¹û¿´µ½ºÍÏÂÍ¼Ò»Ñù£¬¼´±íÊ¾ÅäÖÃÕıÈ·£¬¿ÉÌø¹ıÕâÒ»²½¡£
 
-![](https://github.com/rcdrones/UPSPACK_V2/raw/master/doc/img/14.png)
+![](images/14.png)
 
-Èç¹ûºÍÉÏÍ¼²»Ò»ÖÂ£¬Çë²é¿´ÈçÏÂ£º[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/blob/master/doc/config_uart.md)¡£
+Èç¹ûºÍÉÏÍ¼²»Ò»ÖÂ£¬Çë²é¿´ÈçÏÂ£º[½Ì³Ì](config_uart.md)¡£
 
 * ÏÂÔØ´úÂë¿â£¬²¢ÔËĞĞ¡£[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/blob/master/doc/rpi_sw.md)
 
