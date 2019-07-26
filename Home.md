@@ -28,5 +28,5 @@ UPS python»ùÓÚPython3¿ª·¢£¬ÎÒÃÇ°ÑUPSµÄÊı¾İ°üĞ­Òé½âÎö¡¢IO¿ÚÌ½²â·â×°³ÉÁËUPSÀà¿â£¬¾
 
 Èç¹ûºÍÉÏÍ¼²»Ò»ÖÂ£¬Çë²é¿´ÈçÏÂ£º[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/wiki/config_uart)¡£
 
-* ÏÂÔØ´úÂë¿â£¬²¢ÔËĞĞ¡£[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/blob/master/doc/rpi_sw.md)
+* ÏÂÔØ´úÂë¿â£¬²¢ÔËĞĞ¡£[½Ì³Ì](https://github.com/rcdrones/UPSPACK_V2/wiki/rpi_sw)
 
